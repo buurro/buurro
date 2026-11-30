@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [lullaby (feat. KIRA)](https://open.spotify.com/track/2ldYoT5OjEXmDwyF5W5yu4)
+### [Particle Arts](https://open.spotify.com/track/57faA48chdgnFri6b27IFY)
 
-by Hisatomi, KIRA
+by Virtual Self
