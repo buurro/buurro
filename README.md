@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [Bad Kingdom](https://open.spotify.com/track/52XjrfqvrxaMtjCDYEKkXN)
+### [like JENNIE](https://open.spotify.com/track/0fK7ie6XwGxQTIkpFoWkd1)
 
-by Moderat
+by JENNIE
