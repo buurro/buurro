@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [like JENNIE](https://open.spotify.com/track/0fK7ie6XwGxQTIkpFoWkd1)
+### [マイノリティ脈絡](https://open.spotify.com/track/4ReCD8wyqRUxjqg6qOhC8u)
 
-by JENNIE
+by ZUTOMAYO
