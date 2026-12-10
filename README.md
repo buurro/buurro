@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [Sanji Juunihun](https://open.spotify.com/track/26jQE4o0tM9onEoI4ylGOV)
+### [Two Minds](https://open.spotify.com/track/5RmpD1Z77amkLly5tLyviz)
 
-by TAKU INOUE, Hoshimachi Suisei
+by NERO
