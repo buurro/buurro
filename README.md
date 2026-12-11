@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [Two Minds](https://open.spotify.com/track/5RmpD1Z77amkLly5tLyviz)
+### [XNOR XNOR XNOR](https://open.spotify.com/track/1Hvrq2dWErSamXOIaCiJ5Y)
 
-by NERO
+by Frums
