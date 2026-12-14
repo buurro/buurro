@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [Hardware Store](https://open.spotify.com/track/2Q26sym8OSOl6PfH7LLPtJ)
+### [you're a star](https://open.spotify.com/track/017erFbOyCrdz0yburnVGZ)
 
-by "Weird Al" Yankovic
+by Fred again.., Amyl and The Sniffers
