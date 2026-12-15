@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [you're a star](https://open.spotify.com/track/017erFbOyCrdz0yburnVGZ)
+### [Vicarious](https://open.spotify.com/track/65ShmiE5aLBdcIGr7tHX35)
 
-by Fred again.., Amyl and The Sniffers
+by TOOL
