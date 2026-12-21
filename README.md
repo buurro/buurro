@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [XNOR XNOR XNOR](https://open.spotify.com/track/1Hvrq2dWErSamXOIaCiJ5Y)
+### [アポリア](https://open.spotify.com/track/4dRMK11S35bMfKNJbibh1n)
 
-by Frums
+by ヨルシカ
