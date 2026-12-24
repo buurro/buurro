@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [i-mage <in/AR>](https://open.spotify.com/track/6jYhnMQdDcMDqyGTYU4U7M)
+### [Fairytale,](https://open.spotify.com/track/1ZlY6xG9FqSg1ipZBuczNf)
 
-by Aimer
+by Ado
