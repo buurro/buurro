@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [Fairytale,](https://open.spotify.com/track/1ZlY6xG9FqSg1ipZBuczNf)
+### [GO](https://open.spotify.com/track/3FZPp9lBUvhsxFxKJi3VkB)
 
-by Ado
+by BLACKPINK
