@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [Vicarious](https://open.spotify.com/track/65ShmiE5aLBdcIGr7tHX35)
+### [what we did in the desert](https://open.spotify.com/track/48NL8GMxz08wkiGmGK6Wie)
 
-by TOOL
+by eightiesheadachetape
