@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [what we did in the desert](https://open.spotify.com/track/48NL8GMxz08wkiGmGK6Wie)
+### [よふかしのうた - Yofukashino Uta](https://open.spotify.com/track/0LQs5gRhqJKLOl8fFukRsQ)
 
-by eightiesheadachetape
+by Creepy Nuts
