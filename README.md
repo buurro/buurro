@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [よふかしのうた - Yofukashino Uta](https://open.spotify.com/track/0LQs5gRhqJKLOl8fFukRsQ)
+### [Fairytale,](https://open.spotify.com/track/1ZlY6xG9FqSg1ipZBuczNf)
 
-by Creepy Nuts
+by Ado
