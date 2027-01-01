@@ -1,5 +1,5 @@
 ### 🎵 Song Of The Day
 
-### [Fairytale,](https://open.spotify.com/track/1ZlY6xG9FqSg1ipZBuczNf)
+### [Black Out Days - Subtronics Remix](https://open.spotify.com/track/0Tcy9RRWvcnqepvmVcqv05)
 
-by Ado
+by Phantogram, Subtronics
